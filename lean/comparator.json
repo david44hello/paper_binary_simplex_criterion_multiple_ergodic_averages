@@ -1,0 +1,20 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "SimplexParity.main_theorem_3_1_stationary",
+    "SimplexParity.main_theorem_3_1",
+    "SimplexParity.main_theorem_3_2",
+    "SimplexParity.main_theorem_4_1",
+    "SimplexParity.main_theorem_4_2_forward",
+    "SimplexParity.main_theorem_4_2_sharpness",
+    "SimplexParity.main_theorem_5_1",
+    "SimplexParity.main_theorem_5_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
