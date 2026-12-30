@@ -1,0 +1,24 @@
+# The Linear Commuting Pointwise Ergodic Problem Reduces to One Simplex Parity Test on Zero-Entropy Binary Fields
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-30)  
+**Permanent record:** https://mathpreprints.org/VJLXH.DQPHP  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25773613  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25773612
+
+## Abstract
+
+Fix k ≥ 2. We prove that almost sure convergence of the linear multiple ergodic averages for k commuting probability-preserving automorphisms and bounded measurable observations at a common starting point is equivalent to a single test on stationary binary fields on ℤ^k: averaging the parity signs (−1)^(L_n(w)) of all bits inside successive growing nonnegative lattice simplices. It suffices to test fields supported on a free strictly ergodic binary subshift of zero topological entropy that simultaneously have zero entropy per sampled site on a rich family of sparse digit-sum sets. Moreover, for any prescribed integer R ≥ 1, one may require the same witness law to carry independent fair bits on every union of R arbitrary graphs over coordinate hyperplanes (allowing mixed coordinate directions), and in particular—taking R sufficiently large depending on the number of simplices—on the complete boundaries of any fixed number of lattice simplices. Extending this framework, we establish exact endpoint-degree equivalences for polynomially weighted simplex averages on circle fields, prove pointwise convergence simultaneously against all nilsequences when all coordinate shifts agree after a common positive power on intersections of separating directional pasts, remove character-support hypotheses via partial grid interpolation, and develop the accompanying uniform theory of sparse prediction, uniform maximal tails over arbitrary stationary couplings, conditional entropy budgets, and sharp polynomial-weight cancellation thresholds. The unrestricted pointwise convergence problem for k ≥ 3 commuting maps remains open.
+
+## Contents
+
+- `paper/binary_simplex_criterion_multiple_ergodic_averages_v1.pdf`: the paper (v1, 139 pages).
+- `paper/binary_simplex_criterion_multiple_ergodic_averages_v1.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
